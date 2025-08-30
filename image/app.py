@@ -8,6 +8,9 @@ import os
 from diffusers import StableDiffusionPipeline
 import torch
 import logging
+import re
+from datetime import datetime
+
 
 LOG_PATH = './logs'
 LOGFILE_CONTAINER = f'{LOG_PATH}/logfile_container_image.log'

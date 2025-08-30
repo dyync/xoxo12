@@ -2104,7 +2104,7 @@ def create_app():
                 with gr.Row(visible=True) as row_image:
                     with gr.Column(scale=2):
                         with gr.Accordion(("Image"), open=True, visible=True) as acc_image:
-                            image_prompt = gr.Textbox(label="Prompt", lines=4)
+                            image_prompt = gr.Textbox(placeholder=f'Two dragons fighting in space', value=f'Two dragons fighting in space', label="Image prompt", show_label=True, visible=True, lines=3)
                             image_model=gr.Dropdown(defaults_frontend['image_models'], label="Model ID", info="Select a Image model")
                             
                             image_device=gr.Radio(["cpu", "cuda"], value="cpu", label="Select architecture", info="Your system supports CUDA!. Make sure all drivers installed. /checkcuda if cuda")
